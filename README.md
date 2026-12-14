@@ -44,6 +44,7 @@ Media coming soon.
 
 - **555 Timers:** Although this project uses only a simple astable configuration, I learned about the other 555 timer configurations.
 - **Filters:** I learned about different types of filters while deciding how to smooth the square wave into a sine wave.
+- **Variable Resistance:** I learned how to work with devices that vary in resistance depending on external factors
 
 ## Future Improvements
 
